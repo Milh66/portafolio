@@ -1,158 +1,281 @@
+Banner
+ · CSS
 /* =========================================
-CONTENEDOR PRINCIPAL (Ocupa toda la pantalla)
-========================================= */
+   CONTENEDOR PRINCIPAL (DOS COLUMNAS)
+   ========================================= */
 .hero-section {
-min-height: calc(100vh - 80px); /* 100vh menos la altura aproximada del
-navbar */
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-background: radial-gradient(circle at center, #ffffff 0%, #f6f6f7 70%);
-color: #18181b;
-padding: 2rem 5%;
-position: relative;
+  margin-left: 64px;
+  min-height: calc(100vh - 64px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: radial-gradient(circle at 75% 45%, #ffffff 0%, #f6f6f7 75%);
+  color: #18181b;
+  padding: 2rem 6% 0;
+  position: relative;
+  overflow: hidden;
 }
+ 
+.hero-grid {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 2.5rem;
+}
+ 
 .hero-content {
-max-width: 800px;
-display: flex;
-flex-direction: column;
-align-items: center;
-text-align: center;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding-bottom: 2rem;
 }
+ 
 /* =========================================
-ETIQUETA DE ESTADO (BADGE)
-========================================= */
+   ETIQUETA DE ESTADO (BADGE)
+   ========================================= */
 .status-badge {
-display: flex;
-align-items: center;
-gap: 8px;
-background-color: rgba(0, 0, 0, 0.03);
-border: 1px solid rgba(0, 0, 0, 0.1);
-padding: 0.5rem 1rem;
-border-radius: 20px;
-font-size: 0.85rem;
-color: #5b5b63;
-margin-bottom: 2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 0.45rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #5b5b63;
+  margin-bottom: 1.25rem;
 }
+ 
 .status-dot {
-width: 8px;
-height: 8px;
-background-color: #c2410c; /* Naranja */
-border-radius: 50%;
-box-shadow: 0 0 8px #c2410c; /* Efecto de brillo */
+  width: 8px;
+  height: 8px;
+  background-color: #c2410c;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(194, 65, 12, 0.6);
 }
+ 
 /* =========================================
-FOTO DE PERFIL CIRCULAR
-========================================= */
-.profile-photo-container {
-margin-bottom: 1.5rem;
+   TIPOGRAFÍA (TÍTULOS Y DESCRIPCIÓN)
+   ========================================= */
+.hero-greeting {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #18181b;
+  margin-bottom: 0.4rem;
 }
-.profile-photo {
-width: 160px;
-height: 160px;
-object-fit: cover; /* Evita que la foto se estire si no es cuadrada */
-border-radius: 50%; /* Hace que sea un círculo perfecto */
-border: 6px solid rgba(194, 65, 12, 0.8); /* Borde naranja */
-box-shadow: 0 0 20px rgba(194, 65, 12, 0.35); /* Sombra suave naranja */
-}
-/* =========================================
-TIPOGRAFÍA (Títulos y Descripción)
-========================================= */
+ 
 .hero-title {
-font-size: 4rem;
-font-weight: 700;
-line-height: 1.1;
-margin-bottom: 1.5rem;
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.08;
+  margin-bottom: 1rem;
+  color: #18181b;
 }
+ 
 .text-cyan {
-color: #c2410c; /* Sigue llamándose text-cyan para no tocar el JSX, pero ahora es naranja */
+  color: #c2410c;
 }
+ 
 .hero-subtitle {
-font-size: 1.1rem;
-color: #c2410c;
-font-weight: 500;
-margin-bottom: 1.5rem;
+  font-size: 1rem;
+  color: #c2410c;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-bottom: 1.25rem;
 }
+ 
 .hero-description {
-font-size: 1.1rem;
-color: #5b5b63;
-line-height: 1.6;
-margin-bottom: 2.5rem;
-max-width: 700px;
+  font-size: 1.05rem;
+  color: #5b5b63;
+  line-height: 1.65;
+  margin-bottom: 2rem;
+  max-width: 560px;
 }
+ 
 /* =========================================
-BOTONES
-========================================= */
+   BOTONES
+   ========================================= */
 .hero-buttons {
-display: flex;
-gap: 1rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
+ 
 .btn {
-padding: 0.8rem 2rem;
-border-radius: 8px;
-font-size: 1rem;
-font-weight: 600;
-text-decoration: none;
-transition: all 0.3s ease;
-cursor: pointer;
+  padding: 0.8rem 1.8rem;
+  border-radius: 8px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  cursor: pointer;
 }
+ 
 .btn-primary {
-background-color: #c2410c;
-color: #ffffff;
-border: 2px solid #c2410c;
+  background-color: #c2410c;
+  color: #ffffff;
+  border: 2px solid #c2410c;
 }
+ 
 .btn-primary:hover {
-background-color: transparent;
-color: #c2410c;
+  background-color: transparent;
+  color: #c2410c;
 }
+ 
 .btn-secondary {
-background-color: transparent;
-color: #18181b;
-border: 1px solid rgba(0, 0, 0, 0.15);
+  background-color: #ffffff;
+  color: #18181b;
+  border: 1px solid rgba(0, 0, 0, 0.16);
 }
+ 
 .btn-secondary:hover {
-background-color: rgba(0, 0, 0, 0.05);
+  background-color: rgba(0, 0, 0, 0.04);
 }
+ 
 /* =========================================
-ANIMACIÓN DE LA FLECHA (Opcional)
-========================================= */
-.scroll-indicator {
-position: absolute;
-bottom: 2rem;
-color: #5b5b63;
-font-size: 1.5rem;
-animation: bounce 2s infinite;
+   FOTO DE PERFIL (SIN SOMBREADO INFERIOR)
+   ========================================= */
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  align-self: stretch;
+  min-height: 460px;
 }
-@keyframes bounce {
-0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
-40% { transform: translateY(-10px); }
-60% { transform: translateY(-5px); }
+ 
+.accent-ring {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(194, 65, 12, 0.18) 0%, rgba(194, 65, 12, 0.04) 65%, transparent 100%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  pointer-events: none;
 }
-/* =========================================
-RESPONSIVIDAD (Móviles)
-========================================= */
-@media (max-width: 768px) {
-.hero-title {
-font-size: 2.8rem;
+ 
+.profile-photo-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 440px;
+  height: 460px;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
 }
-.hero-subtitle {
-font-size: 0.95rem;
-}
-.hero-description {
-font-size: 1rem;
-}
+ 
 .profile-photo {
-width: 110px;
-height: 110px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 28px;
+  border: none;
+  box-shadow: none;
 }
-/* En móviles, los botones se apilan uno debajo del otro */
-.hero-buttons {
-flex-direction: column;
-width: 100%;
+ 
+/* =========================================
+   ANIMACIÓN DE LA FLECHA
+   ========================================= */
+.scroll-indicator {
+  position: absolute;
+  bottom: 1.2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #5b5b63;
+  font-size: 1.4rem;
+  text-decoration: none;
+  animation: bounce 2s infinite;
+  z-index: 2;
 }
-.btn {
-width: 100%;
-text-align: center;
+ 
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translate(-50%, 0); }
+  40% { transform: translate(-50%, -8px); }
+  60% { transform: translate(-50%, -4px); }
 }
+ 
+/* =========================================
+   RESPONSIVIDAD (TABLET Y MÓVILES)
+   ========================================= */
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+ 
+  .hero-content {
+    align-items: center;
+    text-align: center;
+    padding-bottom: 0.5rem;
+  }
+ 
+  .hero-description {
+    max-width: 650px;
+  }
+ 
+  .hero-visual {
+    min-height: 340px;
+    align-items: center;
+  }
+ 
+  .profile-photo-container {
+    max-width: 320px;
+    height: 340px;
+    margin-bottom: 0;
+  }
+ 
+  .accent-ring {
+    width: 300px;
+    height: 300px;
+  }
+}
+ 
+@media (max-width: 768px) {
+  .hero-section {
+    margin-left: 0;
+    min-height: calc(100vh - 80px);
+    padding: 2rem 5% 0;
+  }
+ 
+  .hero-title {
+    font-size: 2.8rem;
+  }
+ 
+  .hero-subtitle {
+    font-size: 0.95rem;
+  }
+ 
+  .hero-description {
+    font-size: 1rem;
+  }
+ 
+  .hero-visual {
+    min-height: 290px;
+  }
+ 
+  .profile-photo-container {
+    max-width: 270px;
+    height: 290px;
+  }
+ 
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+ 
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
 }

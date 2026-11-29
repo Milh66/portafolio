@@ -1,18 +1,19 @@
 import './Perfil.css';
+import miFoto from '../../assets/miFoto.jpeg';
 
 const Perfil = () => {
   // Texto de la tarjeta "Perfil profesional" (un parrafo por elemento)
   const parrafos = [
-    "Estudiante de Ingenieria de Software con Inteligencia Artificial en SENATI. Llevo tres años de formacion y me falta un ciclo para egresar",
-    "Me desarrollado aplicaciones web con React, Bootstrap y Git/GitHub, y una aplicacion movil Android en equipo como parte del seminario",
-    "Me gusta trabajar en equipo, aprender tecnologias nuevas y convertir ideas en productos que funcionan."
+    "Estudiante de Ingeniería de Software con Inteligencia Artificial en SENATI. Llevo tres años de formación y me falta un ciclo para egresar.",
+    "He desarrollado aplicaciones web con React, Bootstrap y Git/GitHub, y una aplicación móvil Android en equipo como parte del seminario.",
+    "Me gusta trabajar en equipo, aprender tecnologías nuevas y convertir ideas en productos que funcionan."
   ];
 
-  // Linea  de tiempo de formacion (agrega mas objetos cuando tengas certificados)
+  // Linea de tiempo de formacion (agrega mas objetos cuando tengas certificados)
   const educacionData = [
     {
       id: 1,
-      titulo:"Ingenieria de Software con Inteligencia Artificial",
+      titulo: "Ingeniería de Software con Inteligencia Artificial",
       etiqueta: "En curso",
       detalle: "SENATI . Egreso previsto: COMPLETAR (ciclo/año)"
     }
@@ -34,12 +35,7 @@ const Perfil = () => {
           {/* TARJETA 1: PERFIL PROFESIONAL */}
           <div className="card">
             <div className="card-header">
-              <div className="icon-box">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="12" cy="7" r="4"></circle>
-                </svg>
-              </div>
+              <img src={miFoto} alt="Foto de Mileydi Haro" className="card-avatar" />
               <h3>Perfil profesional</h3>
             </div>
 
@@ -49,7 +45,7 @@ const Perfil = () => {
               ))}
             </div>
           </div>
-            
+
           {/*TARJETA 2: EDUCACIÓN */}
           <div className="card">
             <div className="card-header">

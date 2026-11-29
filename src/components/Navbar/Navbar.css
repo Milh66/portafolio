@@ -1,17 +1,86 @@
 /* =========================================
-   ESTILOS GENERALES DEL NAVBAR
+   BARRA LATERAL IZQUIERDA (ESCRITORIO)
+   ========================================= */
+.sidebar-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 64px;
+  height: 100vh;
+  background-color: #f8f9fa;
+  border-right: 1px solid #e4e4e7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 1000;
+}
+
+.sidebar-brand {
+  width: 64px;
+  height: 64px;
+  background-color: #c2410c;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-menu {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sidebar-item {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  color: #71717a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.sidebar-item svg {
+  width: 20px;
+  height: 20px;
+}
+
+.sidebar-item:hover,
+.sidebar-item.active {
+  color: #c2410c;
+  background-color: rgba(194, 65, 12, 0.1);
+}
+
+/* =========================================
+   ESTILOS GENERALES DEL NAVBAR SUPERIOR
    ========================================= */
 .navbar {
+  margin-left: 64px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1.2rem 5%;
+  padding: 1rem 5%;
+  min-height: 64px;
   background-color: #f8f9fa;
   color: #18181b;
   position: sticky;
   top: 0;
-  z-index: 1000;
+  z-index: 900;
   border-bottom: 1px solid #e4e4e7;
+}
+
+.navbar-contact {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.85rem;
+  color: #71717a;
 }
 
 /* =========================================
@@ -24,22 +93,10 @@
   color: #18181b;
 }
 
-/* Cambia el celeste por el naranja terracota en toda la página */
 .text-cyan,
 .navbar-logo span,
-.hero-title span,
-h1 span {
+.hero-title span {
   color: #c2410c !important;
-}
-
-/* Pone "Mileydi Haro" del centro en una sola línea */
-h1, .hero-title {
-  color: #18181b;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 0.6rem;
-  flex-wrap: wrap;
 }
 
 /* =========================================
@@ -85,6 +142,18 @@ h1, .hero-title {
    MEDIA QUERY: VERSIÓN MÓVIL Y TABLET
    ========================================= */
 @media (max-width: 768px) {
+  .sidebar-nav {
+    display: none;
+  }
+
+  .navbar {
+    margin-left: 0;
+  }
+
+  .navbar-contact {
+    display: none;
+  }
+
   .navbar-toggle {
     display: flex;
   }
@@ -108,4 +177,3 @@ h1, .hero-title {
     display: flex;
   }
 }
-
